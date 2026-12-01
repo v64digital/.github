@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/logo.png" width="160" alt="V64 Digital Logo">
+  <img src="./assets/logo.png" width="160" alt="V64 Digital Logo">
 </p>
 
 <h1 align="center">V64 Digital</h1>
@@ -51,8 +51,4 @@ Have a project, business idea, or collaboration in mind? We'd love to hear from 
 - 📩 Business Email: [info@v64digital.com](mailto\:info@v64digital.com)
 - 💻 GitHub: [https://github.com/V64Digital](https://github.com/V64Digital)
 
----
 
-\<p align="center">   \<strong>V64 DIGITAL\</strong>\<br/>   Your Ideas. Our Expertise. Digital Excellence. \</p>
-
-\<p align="center">   © 2026 V64 Digital. All rights reserved. \</p>
