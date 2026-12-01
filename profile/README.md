@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="../assets/logo.png" width="160" alt="V64 Digital Logo">
+</p>
+
+<h1 align="center">V64 Digital</h1>
+
+<p align="center">
+  Your Ideas. Our Expertise. Digital Excellence.
+</p>
 # V64 Digital 🚀
 
 ### Your Ideas. Our Expertise. Digital Excellence.
